@@ -41,10 +41,8 @@ Screens never write SQL, and DAO classes never show pop-ups.
 - Student: roll no + password. Only students in the `students` table can log in
   (the admin adds them in the Students tab).
 
-## Fine rule
 
-14 days free, then Rs 5 per day (change in `model/IssuedBook.java`).
-A student cannot be deleted while a book is still not returned.
+
 
 
 
